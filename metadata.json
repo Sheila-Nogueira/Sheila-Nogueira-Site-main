@@ -1,0 +1,8 @@
+{
+  "name": "Sheila Nogueira - Pós-Operatório e Depilação a Laser",
+  "description": "Cuidados especializados em pós-operatório, drenagem linfática, depilação a laser e suporte para gestantes com a fisioterapeuta Sheila Nogueira. Cuidado seguro para resultados reais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

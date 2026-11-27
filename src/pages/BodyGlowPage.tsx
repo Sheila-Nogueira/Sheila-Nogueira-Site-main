@@ -1,0 +1,273 @@
+import React from 'react';
+import { BODY_GLOW_DATA } from '../data/siteData';
+import { Reveal } from '../components/Reveal';
+import { BodyGlowIcon } from '../components/SocialIcons';
+
+export function BodyGlowPage() {
+  const { whatsappHref, hero, howItWorks, results, conditions, maintenance } =
+    BODY_GLOW_DATA;
+
+  return (
+    <main>
+      {/* ====================================================================
+          BLOCK 1: HERO WITH PHOTO BACKDROP (uHW7OS)
+         ==================================================================== */}
+      <section className="relative w-full min-h-[377px] lg:min-h-[394px] flex items-center justify-center overflow-hidden bg-[#241f1c]">
+        <img
+          src={hero.backgroundImage}
+          alt="Protocolo Body Glow — Sheila Nogueira"
+          referrerPolicy="no-referrer"
+          className="absolute inset-0 w-full h-full object-cover object-center"
+        />
+        <div className="absolute inset-0 bg-black/50" />
+
+        <div className="relative z-10 max-w-[878px] mx-auto px-4 py-12 lg:py-14 text-center flex flex-col items-center">
+          <Reveal animation="fade" delay={0.1} immediate>
+            <span className="text-[13px] leading-[1.5] text-[#d9ccbd]">
+              {hero.kicker}
+            </span>
+          </Reveal>
+
+          <Reveal animation="rise" delay={0.1} immediate className="mt-3">
+            <h1 className="font-serif text-[40px] lg:text-[56px] leading-[1.3] lg:leading-[1.25] text-[#faf8f5]">
+              {hero.headlineBefore}
+              <span className="text-[#b2977a]">
+                <strong className="font-bold">{hero.headlineAccent}</strong>
+              </span>
+            </h1>
+          </Reveal>
+
+          <Reveal animation="slide" delay={0.1} immediate className="mt-4 max-w-[780px]">
+            <p className="text-[16px] leading-[1.65] text-[#faf8f5]">
+              {hero.subtitle}
+            </p>
+          </Reveal>
+
+          <div className="mt-7">
+            <Reveal animation="rise" delay={0.1} hover="lift" loop="pulse" immediate>
+              <a
+                href={whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center w-[278px] lg:w-[304px] h-[48px] lg:h-[53px] rounded-[8px] bg-[#25d366] hover:bg-[#8e7861] text-[#075e54] hover:text-white text-[16px] lg:text-[20px] font-medium transition-colors shadow-[0_4px_16px_rgba(0,0,0,0.18)] whitespace-nowrap"
+              >
+                {hero.ctaLabel}
+              </a>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
+      {/* ====================================================================
+          BLOCK 2: COMO FUNCIONA — 5 SESSÕES (vbKKyd)
+         ==================================================================== */}
+      <section className="w-full bg-[#e8e6e3]">
+        <div className="max-w-[1224px] mx-auto px-4 lg:px-[84px] py-[40px] lg:py-[44px]">
+          <div className="text-center lg:text-left mb-8">
+            <p className="text-[14px] lg:text-[16px] text-[#241f1c] sn-text-shimmer sn-text-shimmer--loop">
+              {howItWorks.kicker}
+            </p>
+            <Reveal animation="slide-right" delay={0.1}>
+              <h2 className="font-serif text-[32px] lg:text-[40px] leading-[1.3] text-[#241f1c] mt-2">
+                {howItWorks.headline}
+              </h2>
+            </Reveal>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7 text-center lg:text-left">
+            {howItWorks.steps.map((step) => (
+              <div key={step.number} className="space-y-2">
+                <span className="text-[14px] text-[#241f1c] tabular-nums block">
+                  {step.number}
+                </span>
+                <h4
+                  className={`font-serif text-[18px] leading-[1.4] text-[#241f1c] ${
+                    step.shimmer ? 'sn-text-shimmer' : ''
+                  }`}
+                >
+                  {step.title}
+                </h4>
+                <p className="text-[13px] leading-[1.55] text-[#241f1c]">
+                  {step.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ====================================================================
+          BLOCK 3: RESULTADOS VISÍVEIS (ilGttm)
+         ==================================================================== */}
+      <section className="w-full bg-[#faf8f5]">
+        <div className="max-w-[1224px] mx-auto px-4 lg:px-[84px] py-[40px] lg:py-[48px]">
+          <div className="text-center lg:text-left mb-8 lg:mb-10">
+            <p className="text-[14px] lg:text-[16px] text-[#241f1c] sn-text-shimmer sn-text-shimmer--loop">
+              {results.kicker}
+            </p>
+            <h2 className="font-serif text-[32px] lg:text-[40px] leading-[1.3] text-[#241f1c] mt-2">
+              {results.headline}
+            </h2>
+            <p className="text-[15px] lg:text-[16px] leading-[1.6] text-[#241f1c]/85 mt-3">
+              {results.subtitle}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            {results.cards.map((card) => (
+              <Reveal
+                key={card.id}
+                animation="none"
+                hover="lift"
+                className="bg-[#e8e6e3] rounded-[16px] shadow-xl p-6 flex flex-col items-center lg:items-start text-center lg:text-left"
+              >
+                <BodyGlowIcon name={card.icon} className="w-10 h-10 lg:w-12 lg:h-12 mb-4" />
+                <h3 className="font-serif text-[22px] lg:text-[26px] leading-[1.35] text-[#241f1c]">
+                  {card.title}
+                </h3>
+                <p className="text-[14px] lg:text-[15px] leading-[1.6] text-[#241f1c]/85 mt-2">
+                  {card.description}
+                </p>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ====================================================================
+          BLOCK 4: CONDIÇÕES ESPECIAIS (gsUGD6)
+         ==================================================================== */}
+      <section className="w-full bg-[#c8b9ab]">
+        <div className="max-w-[700px] mx-auto px-4 py-8 lg:py-9 text-center">
+          <p className="text-[14px] lg:text-[16px] text-[#241f1c] sn-text-shimmer sn-text-shimmer--loop">
+            {conditions.kicker}
+          </p>
+          <p className="font-serif text-[20px] lg:text-[24px] leading-[1.4] text-[#241f1c] mt-2">
+            {conditions.textBefore}
+            <strong className="font-bold">{conditions.textBold}</strong>
+            {conditions.textAfter}
+          </p>
+        </div>
+      </section>
+
+      {/* ====================================================================
+          BLOCK 5: INDICAÇÕES E MANUTENÇÃO (9mSvCD)
+         ==================================================================== */}
+      <section className="w-full bg-[#faf8f5]">
+        <div className="max-w-[1224px] mx-auto px-4 lg:px-[80px] py-[40px] lg:py-[52px]">
+          <div className="text-center lg:text-left mb-8 lg:mb-10">
+            <p className="text-[14px] lg:text-[16px] text-[#241f1c] sn-text-shimmer sn-text-shimmer--loop">
+              {maintenance.kicker}
+            </p>
+            <Reveal animation="slide-left" delay={0.1}>
+              <h2 className="font-serif text-[32px] lg:text-[40px] leading-[1.3] text-[#241f1c] mt-2">
+                {maintenance.headline}
+              </h2>
+            </Reveal>
+          </div>
+
+          <div className="space-y-12 lg:space-y-14">
+            {/* Row 1: Image Left, Text Right */}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
+              <div className="lg:col-span-6">
+                <Reveal
+                  animation="slide-left"
+                  loop="float"
+                  className="rounded-[20px] overflow-hidden w-full aspect-[328/247] lg:aspect-[526/390] shadow-md"
+                >
+                  <a
+                    href={whatsappHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block w-full h-full"
+                  >
+                    <img
+                      src={maintenance.block1.image}
+                      alt={maintenance.block1.alt}
+                      referrerPolicy="no-referrer"
+                      loading="lazy"
+                      className="w-full h-full object-cover"
+                    />
+                  </a>
+                </Reveal>
+              </div>
+              <div className="lg:col-span-6 text-center lg:text-left">
+                <Reveal animation="slide-right">
+                  <h3 className="font-serif text-[24px] lg:text-[28px] leading-[1.35] text-[#241f1c]">
+                    {maintenance.block1.title}
+                  </h3>
+                  <p className="text-[16px] leading-[1.75] text-[#241f1c] mt-4 max-w-[433px] mx-auto lg:mx-0">
+                    {maintenance.block1.description}
+                  </p>
+                </Reveal>
+              </div>
+            </div>
+
+            {/* Row 2: Text Left, Image Right */}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
+              <div className="lg:col-span-6 text-center lg:text-left flex flex-col items-center lg:items-start">
+                <Reveal animation="slide-left">
+                  <h3 className="font-serif text-[24px] lg:text-[28px] leading-[1.35] text-[#241f1c]">
+                    {maintenance.block2.title}
+                  </h3>
+                  <p className="text-[16px] leading-[1.75] text-[#241f1c] mt-4 max-w-[433px] mx-auto lg:mx-0">
+                    {maintenance.block2.description}
+                  </p>
+                </Reveal>
+
+                {/* Desktop CTA */}
+                <Reveal animation="slide" className="hidden lg:block mt-8">
+                  <a
+                    href={whatsappHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center w-[304px] h-[53px] rounded-[8px] bg-[#25d366] hover:bg-[#8e7861] text-[#075e54] hover:text-white text-[20px] font-medium transition-colors shadow-[0_4px_16px_rgba(0,0,0,0.12)] whitespace-nowrap"
+                  >
+                    {maintenance.block2.ctaLabel}
+                  </a>
+                </Reveal>
+              </div>
+
+              <div className="lg:col-span-6 flex justify-center">
+                <Reveal
+                  animation="slide-right"
+                  loop="float"
+                  className="rounded-[20px] overflow-hidden w-[291px] sm:w-[360px] lg:w-full aspect-[291/218] lg:aspect-[523/390] shadow-md"
+                >
+                  <a
+                    href="https://wa.me/5527998533318?text=Ol%C3%A1,%20vim%20do%20Site%20e%20gostaria%20de%20saber%20mais!"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block w-full h-full"
+                  >
+                    <img
+                      src={maintenance.block2.image}
+                      alt={maintenance.block2.alt}
+                      referrerPolicy="no-referrer"
+                      loading="lazy"
+                      className="w-full h-full object-cover"
+                    />
+                  </a>
+                </Reveal>
+              </div>
+
+              {/* Mobile CTA below second photo */}
+              <div className="lg:hidden flex justify-center">
+                <Reveal animation="slide">
+                  <a
+                    href={whatsappHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center w-[278px] h-[48px] rounded-[8px] bg-[#25d366] hover:bg-[#8e7861] text-[#075e54] hover:text-white text-[16px] font-medium transition-colors shadow-[0_4px_16px_rgba(0,0,0,0.12)] whitespace-nowrap"
+                  >
+                    {maintenance.block2.ctaLabel}
+                  </a>
+                </Reveal>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}
