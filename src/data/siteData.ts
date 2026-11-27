@@ -68,7 +68,6 @@ export const HEADER_NAV: Array<{ label: string; route: PageRoute }> = [
   { label: 'Página Inicial', route: '/' },
   { label: 'Laser Time', route: '/laser-time' },
   { label: 'Body Glow', route: '/body-glow' },
-  { label: 'Contato', route: '/contato' },
 ];
 
 export const FOOTER_NAV: Array<{
