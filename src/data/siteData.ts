@@ -316,6 +316,7 @@ export const HOME_DATA = {
       image: '/images/massagem-bioeletricoquantico-VczMctKDvKrjYXzl.webp',
       alt: 'Massagem Bioeletroquântica em São Mateus - ES com Sheila Nogueira',
       href: 'https://wa.me/5527998533318?text=Ol%C3%A1,+vim+do+Site+e+gostaria+de+saber+mais+sobre+a+Massagem+Bioeletroqu%C3%A2ntica.',
+      objectPosition: '50% 100%',
       animation: 'rise',
       hover: 'grow',
     },
