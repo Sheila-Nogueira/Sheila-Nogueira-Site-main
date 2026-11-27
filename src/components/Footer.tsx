@@ -181,7 +181,7 @@ export function Footer({ onNavigate }: FooterProps) {
                   src={SITE_INFO.agencyLogoUrl}
                   alt={SITE_INFO.agencyLogoAlt}
                   referrerPolicy="no-referrer"
-                  className="h-[25px] w-auto object-contain"
+                  className="h-[75px] w-auto object-contain"
                 />
               </a>
             </Reveal>
