@@ -297,6 +297,7 @@ export const HOME_DATA = {
       image: '/images/desintoxicacao-com-invel-GzMQAK4QZJ6TWJYS.webp',
       alt: 'Desintoxicação com Invel em São Mateus - ES com Sheila Nogueira',
       href: 'https://wa.me/5527998533318?text=Ol%C3%A1,+vim+do+Site+e+gostaria+de+saber+mais+sobre+a+Massagem+Com+Invel.',
+      objectPosition: '50% 100%',
       animation: 'slide-left',
       hover: 'grow',
     },

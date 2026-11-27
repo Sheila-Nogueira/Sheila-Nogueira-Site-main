@@ -207,13 +207,12 @@ export function HomePage({ onNavigate }: HomePageProps) {
                         alt={item.alt}
                         referrerPolicy="no-referrer"
                         loading="lazy"
-                        className={`w-full h-full object-cover ${
-                          item.objectPosition === '50% 70%'
-                            ? 'object-[50%_70%]'
-                            : item.objectPosition === '50% 85%'
-                              ? 'object-[50%_85%]'
-                              : 'object-center'
-                        }`}
+                        style={
+                          item.objectPosition
+                            ? { objectPosition: item.objectPosition }
+                            : undefined
+                        }
+                        className="w-full h-full object-cover object-center"
                       />
                     </a>
                   </Reveal>
