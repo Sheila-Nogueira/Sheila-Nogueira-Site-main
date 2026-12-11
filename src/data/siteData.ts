@@ -60,7 +60,7 @@ export const SITE_INFO = {
 };
 
 export const STICKY_BAR = {
-  text: 'Laser Time - 04, 05 e 07 de Dezembro | AGENDAR!',
+  text: 'Laser Time - 11 e 12 de Janeiro | AGENDAR!',
   href: 'https://wa.me/5527998533318?text=Ol%C3%A1,%20vim%20do%20Site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20Laser%20Time!',
 };
 
@@ -408,7 +408,7 @@ export const HOME_DATA = {
       route: '/body-glow' as PageRoute,
     },
     {
-      image: '/images/laser-time-QmIKfC2ztsGLloCt.png',
+      image: '/images/laser-time-jan.png',
       alt: 'Laser Time — Epilação a Laser com tecnologia LightSheer',
       route: '/laser-time' as PageRoute,
     },
@@ -422,7 +422,7 @@ export const LASER_TIME_DATA = {
     headlineBold: 'Cuidado Humanizado',
     subtitle:
       'Garanta sua vaga para sessões de epilação a laser com tecnologia de ponta e resultados duradouros. Agende seu horário exclusivo via WhatsApp.',
-    image: '/images/laser-time-QmIKfC2ztsGLloCt.png',
+    image: '/images/laser-time-jan.png',
     imageAlt: 'Laser Time - Epilação a Laser LightSheer em São Mateus - ES',
     whatsappHref:
       'https://wa.me/5527998533318?text=Ol%C3%A1,%20vim%20do%20Site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20Laser%20Time!',
@@ -431,7 +431,7 @@ export const LASER_TIME_DATA = {
   },
   editionBanner: {
     kicker: 'Próxima Edição Confirmada',
-    dates: '04, 05 e 07 de Dezembro',
+    dates: '11 e 12 de Janeiro',
     note: 'No nosso consultório, com agenda limitada!',
   },
   protocol: {
