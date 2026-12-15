@@ -1,5 +1,5 @@
 import React from 'react';
-import { Phone } from 'lucide-react';
+import { MapPin, Phone } from 'lucide-react';
 import { CONTATO_DATA, SITE_INFO } from '../data/siteData';
 import { Reveal } from '../components/Reveal';
 import { FacebookIcon, InstagramIcon } from '../components/SocialIcons';
@@ -131,11 +131,17 @@ export function ContatoPage() {
          ==================================================================== */}
       <section className="w-full bg-[var(--sn-bg-section-accent-soft)]">
         <div className="max-w-[1224px] mx-auto px-4 lg:px-0 py-[36px] lg:py-[40px]">
-          <div className="lg:pl-[103px] text-center lg:text-left mb-5">
+          <div className="lg:px-[103px] text-center lg:text-left mb-5">
             <Reveal animation="slide">
-              <p className="text-[14px] text-[var(--sn-text-secondary)] sn-text-shimmer sn-text-shimmer--loop">
-                {location.kicker}
-              </p>
+              <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2">
+                <p className="text-[14px] text-[var(--sn-text-secondary)] sn-text-shimmer sn-text-shimmer--loop">
+                  {location.kicker}
+                </p>
+                <p className="inline-flex items-center justify-center lg:justify-end gap-1.5 text-[14px] font-medium text-[var(--sn-text-primary)]">
+                  <MapPin className="w-4 h-4 shrink-0 text-[var(--sn-text-secondary)]" aria-hidden="true" />
+                  <span>R. Dr. Arlíndo Sodré, 507 - Fátima, São Mateus - ES, 29933-540, Brazil</span>
+                </p>
+              </div>
             </Reveal>
           </div>
 
