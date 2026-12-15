@@ -52,7 +52,7 @@ export const SITE_INFO = {
   agencyLogoUrl: '/images/logo-agaancia-kolmme-branca-GLEwaMWzHpjSRlrY.png',
   agencyLogoAlt: 'Feito e cuidado por Agência Kolmme!',
   agencyUrl: 'https://kolmme.com.br/',
-  copyrightYear: '2026',
+  copyrightYear: '2025-2027',
   googleMapsEmbedHome:
     'https://maps.google.com/maps?q=Sheila%20nogueira%20P%C3%B3s%20operatorio%20e%20depila%C3%A7%C3%A3o%20a%20Laser%20em%20S%C3%A3o%20Mateus%20-%20ES&t=m&z=13&ie=UTF8&output=embed',
   googleMapsEmbedContato:

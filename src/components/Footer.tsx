@@ -164,8 +164,15 @@ export function Footer({ onNavigate }: FooterProps) {
         <div className="pt-4 grid grid-cols-1 lg:grid-cols-3 gap-4 items-center text-center">
           <Reveal animation="fade" className="lg:text-left">
             <p className="text-[13px] font-light leading-[1.5] text-[var(--sn-text-primary)]">
-              © {SITE_INFO.copyrightYear} {SITE_INFO.brandName}{' '}
-              <span className="text-[var(--sn-text-accent)]">-</span> Todos os direitos reservados.
+              <a
+                href={SITE_INFO.agencyUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-[var(--sn-hover-link)] transition-colors"
+              >
+                © {SITE_INFO.copyrightYear} {SITE_INFO.brandName}{' '}
+                <span className="text-[var(--sn-text-accent)]">-</span> Todos os direitos reservados.
+              </a>
             </p>
           </Reveal>
 
