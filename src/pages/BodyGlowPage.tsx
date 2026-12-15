@@ -29,7 +29,7 @@ export function BodyGlowPage() {
           </Reveal>
 
           <Reveal animation="rise" delay={0.1} immediate className="mt-3">
-            <h1 className="font-serif text-[40px] lg:text-[56px] leading-[1.3] lg:leading-[1.25] text-white">
+            <h1 className="font-semibold text-[36px] lg:text-[52px] leading-[1.25] lg:leading-[1.2] text-white">
               {hero.headlineBefore}
               <span className="text-[var(--sn-text-hero-accent)]">
                 <strong className="font-bold">{hero.headlineAccent}</strong>
@@ -68,7 +68,7 @@ export function BodyGlowPage() {
               {howItWorks.kicker}
             </p>
             <Reveal animation="slide-right" delay={0.1}>
-              <h2 className="font-serif text-[32px] lg:text-[40px] leading-[1.3] text-[var(--sn-text-primary)] mt-2">
+              <h2 className="font-semibold text-[30px] lg:text-[38px] leading-[1.3] text-[var(--sn-text-primary)] mt-2">
                 {howItWorks.headline}
               </h2>
             </Reveal>
@@ -81,7 +81,7 @@ export function BodyGlowPage() {
                   {step.number}
                 </span>
                 <h4
-                  className={`font-serif text-[18px] leading-[1.4] text-[var(--sn-text-primary)] ${
+                  className={`font-semibold text-[17px] leading-[1.4] text-[var(--sn-text-primary)] ${
                     step.shimmer ? 'sn-text-shimmer' : ''
                   }`}
                 >
@@ -105,7 +105,7 @@ export function BodyGlowPage() {
             <p className="text-[14px] lg:text-[16px] text-[var(--sn-text-secondary)] sn-text-shimmer sn-text-shimmer--loop">
               {results.kicker}
             </p>
-            <h2 className="font-serif text-[32px] lg:text-[40px] leading-[1.3] text-[var(--sn-text-primary)] mt-2">
+            <h2 className="font-semibold text-[30px] lg:text-[38px] leading-[1.3] text-[var(--sn-text-primary)] mt-2">
               {results.headline}
             </h2>
             <p className="text-[15px] lg:text-[16px] leading-[1.6] text-[var(--sn-text-secondary)] mt-3">
@@ -122,7 +122,7 @@ export function BodyGlowPage() {
                 className="bg-[var(--sn-bg-card-alt)] border border-[var(--sn-border-card)] rounded-[16px] shadow-[var(--sn-shadow-card)] p-6 flex flex-col items-center lg:items-start text-center lg:text-left"
               >
                 <BodyGlowIcon name={card.icon} className="w-10 h-10 lg:w-12 lg:h-12 mb-4" />
-                <h3 className="font-serif text-[22px] lg:text-[26px] leading-[1.35] text-[var(--sn-text-primary)]">
+                <h3 className="font-semibold text-[20px] lg:text-[24px] leading-[1.35] text-[var(--sn-text-primary)]">
                   {card.title}
                 </h3>
                 <p className="text-[14px] lg:text-[15px] leading-[1.6] text-[var(--sn-text-secondary)] mt-2">
@@ -142,7 +142,7 @@ export function BodyGlowPage() {
           <p className="text-[14px] lg:text-[16px] text-[var(--sn-text-secondary)] sn-text-shimmer sn-text-shimmer--loop">
             {conditions.kicker}
           </p>
-          <p className="font-serif text-[20px] lg:text-[24px] leading-[1.4] text-[var(--sn-text-primary)] mt-2">
+          <p className="font-medium text-[20px] lg:text-[24px] leading-[1.4] text-[var(--sn-text-primary)] mt-2">
             {conditions.textBefore}
             <strong className="font-bold">{conditions.textBold}</strong>
             {conditions.textAfter}
@@ -160,7 +160,7 @@ export function BodyGlowPage() {
               {maintenance.kicker}
             </p>
             <Reveal animation="slide-left" delay={0.1}>
-              <h2 className="font-serif text-[32px] lg:text-[40px] leading-[1.3] text-[var(--sn-text-primary)] mt-2">
+              <h2 className="font-semibold text-[30px] lg:text-[38px] leading-[1.3] text-[var(--sn-text-primary)] mt-2">
                 {maintenance.headline}
               </h2>
             </Reveal>
@@ -193,7 +193,7 @@ export function BodyGlowPage() {
               </div>
               <div className="lg:col-span-6 text-center lg:text-left">
                 <Reveal animation="slide-right">
-                  <h3 className="font-serif text-[24px] lg:text-[28px] leading-[1.35] text-[var(--sn-text-primary)]">
+                  <h3 className="font-semibold text-[22px] lg:text-[26px] leading-[1.35] text-[var(--sn-text-primary)]">
                     {maintenance.block1.title}
                   </h3>
                   <p className="text-[16px] leading-[1.75] text-[var(--sn-text-secondary)] mt-4 max-w-[433px] mx-auto lg:mx-0">
@@ -207,7 +207,7 @@ export function BodyGlowPage() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
               <div className="lg:col-span-6 text-center lg:text-left flex flex-col items-center lg:items-start">
                 <Reveal animation="slide-left">
-                  <h3 className="font-serif text-[24px] lg:text-[28px] leading-[1.35] text-[var(--sn-text-primary)]">
+                  <h3 className="font-semibold text-[22px] lg:text-[26px] leading-[1.35] text-[var(--sn-text-primary)]">
                     {maintenance.block2.title}
                   </h3>
                   <p className="text-[16px] leading-[1.75] text-[var(--sn-text-secondary)] mt-4 max-w-[433px] mx-auto lg:mx-0">

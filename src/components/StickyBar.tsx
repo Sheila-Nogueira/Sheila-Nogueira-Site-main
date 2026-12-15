@@ -11,7 +11,7 @@ export function StickyBar() {
             href={STICKY_BAR.href}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-serif text-[12px] leading-[1.3] text-[var(--sn-text-primary)] hover:text-[var(--sn-hover-link)] transition-colors text-center block py-2"
+            className="font-medium text-[12px] tracking-[0.02em] leading-[1.3] text-[var(--sn-text-primary)] hover:text-[var(--sn-hover-link)] transition-colors text-center block py-2"
           >
             {STICKY_BAR.text}
           </a>

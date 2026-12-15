@@ -52,7 +52,7 @@ export function Header({ currentRoute, onNavigate }: HeaderProps) {
                   e.preventDefault();
                   handleLinkClick(item.route);
                 }}
-                className={`text-[14px] leading-[1.5] font-normal whitespace-nowrap shrink-0 transition-colors relative py-1 ${
+                className={`text-[14px] leading-[1.5] font-medium whitespace-nowrap shrink-0 transition-colors relative py-1 ${
                   isActive
                     ? 'text-[var(--sn-text-strong)] after:content-[""] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[1.5px] after:bg-[var(--sn-text-primary)]'
                     : 'text-[var(--sn-text-strong)] hover:text-[var(--sn-hover-link)]'
@@ -112,7 +112,7 @@ export function Header({ currentRoute, onNavigate }: HeaderProps) {
                     e.preventDefault();
                     handleLinkClick(item.route);
                   }}
-                  className={`text-[16px] font-normal py-1 transition-colors ${
+                  className={`text-[16px] font-medium py-1 transition-colors ${
                     isActive
                       ? 'text-[var(--sn-text-primary)] underline underline-offset-4'
                       : 'text-[var(--sn-text-secondary)] hover:text-[var(--sn-hover-link)]'

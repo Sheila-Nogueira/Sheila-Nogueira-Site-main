@@ -38,7 +38,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
 
               {/* Hero H1 */}
               <Reveal animation="slide-left" delay={0.1} immediate className="max-w-[606px]">
-                <h1 className="font-serif text-[32px] lg:text-[56px] leading-[1.3] lg:leading-[1.25] text-[var(--sn-text-primary)] sn-text-shimmer sn-text-shimmer--loop">
+                <h1 className="font-semibold text-[32px] lg:text-[52px] leading-[1.25] lg:leading-[1.2] text-[var(--sn-text-primary)] sn-text-shimmer sn-text-shimmer--loop">
                   {hero.headline}
                 </h1>
               </Reveal>
@@ -57,7 +57,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                     href={hero.primaryCta.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center w-[226px] lg:w-[297px] h-[48px] lg:h-[53px] rounded-[8px] bg-[var(--sn-btn-primary-bg)] hover:bg-[var(--sn-btn-primary-hover-bg)] text-[var(--sn-btn-primary-text)] font-serif text-[16px] lg:text-[20px] transition-colors shadow-[var(--sn-shadow-btn)] whitespace-nowrap"
+                    className="inline-flex items-center justify-center w-[226px] lg:w-[297px] h-[48px] lg:h-[53px] rounded-[8px] bg-[var(--sn-btn-primary-bg)] hover:bg-[var(--sn-btn-primary-hover-bg)] text-[var(--sn-btn-primary-text)] font-medium text-[15px] lg:text-[18px] transition-colors shadow-[var(--sn-shadow-btn)] whitespace-nowrap"
                   >
                     {hero.primaryCta.label}
                   </a>
@@ -75,7 +75,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                   <button
                     type="button"
                     onClick={() => onNavigate('/', hero.secondaryCta.hash)}
-                    className="inline-flex items-center justify-center w-[249px] h-[53px] rounded-[8px] bg-[var(--sn-btn-secondary-bg)] hover:bg-[var(--sn-btn-secondary-hover-bg)] text-[var(--sn-btn-secondary-text)] font-serif text-[16px] transition-colors shadow-[var(--sn-shadow-btn)] cursor-pointer whitespace-nowrap"
+                    className="inline-flex items-center justify-center w-[249px] h-[53px] rounded-[8px] bg-[var(--sn-btn-secondary-bg)] hover:bg-[var(--sn-btn-secondary-hover-bg)] text-[var(--sn-btn-secondary-text)] font-medium text-[15px] transition-colors shadow-[var(--sn-shadow-btn)] cursor-pointer whitespace-nowrap"
                   >
                     {hero.secondaryCta.label}
                   </button>
@@ -125,7 +125,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 </p>
               </Reveal>
               <Reveal animation="slide" delay={0.12} className="mt-4 lg:mt-5 max-w-[521px] mx-auto lg:mx-0">
-                <h2 className="font-serif text-[24px] lg:text-[40px] leading-[1.3] text-[var(--sn-text-primary)]">
+                <h2 className="font-semibold text-[24px] lg:text-[38px] leading-[1.3] text-[var(--sn-text-primary)]">
                   {about.headline}
                 </h2>
               </Reveal>
@@ -165,7 +165,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 {servicesSection.kicker}
               </p>
             </Reveal>
-            <h2 className="font-serif text-[24px] lg:text-[40px] leading-[1.3] text-[var(--sn-text-primary)] mt-3 lg:mt-2">
+            <h2 className="font-semibold text-[24px] lg:text-[38px] leading-[1.3] text-[var(--sn-text-primary)] mt-3 lg:mt-2">
               {servicesSection.headline}
             </h2>
             <p className="text-[14px] leading-[1.3] text-[var(--sn-text-secondary)] mt-2">
@@ -227,7 +227,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                     className="mt-3 text-center lg:text-left"
                   >
                     <h3
-                      className={`font-serif text-[18px] lg:text-[28px] leading-[1.3] lg:leading-[1.35] text-[var(--sn-text-primary)] ${
+                      className={`font-semibold text-[18px] lg:text-[24px] leading-[1.3] lg:leading-[1.35] text-[var(--sn-text-primary)] ${
                         item.titleShimmer ? 'sn-text-shimmer' : ''
                       }`}
                     >
@@ -278,7 +278,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
               </p>
             </Reveal>
             <Reveal animation="slide" delay={0.1}>
-              <h3 className="font-serif text-[24px] lg:text-[48px] leading-[1.3] text-[var(--sn-text-strong)] mt-1">
+              <h3 className="font-semibold text-[24px] lg:text-[42px] leading-[1.3] text-[var(--sn-text-strong)] mt-1">
                 {instagram.headline}
               </h3>
             </Reveal>
@@ -301,7 +301,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
               </p>
             </Reveal>
             <Reveal animation="slide-left" delay={0.1}>
-              <h2 className="font-serif text-[24px] lg:text-[40px] leading-[1.3] text-[var(--sn-text-primary)] mt-2">
+              <h2 className="font-semibold text-[24px] lg:text-[38px] leading-[1.3] text-[var(--sn-text-primary)] mt-2">
                 {bodyGlowFeature.headline}
               </h2>
             </Reveal>
@@ -359,7 +359,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                     href={bodyGlowFeature.card1Href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center w-[226px] h-[48px] rounded-[8px] bg-[var(--sn-btn-muted-bg)] hover:bg-[var(--sn-btn-muted-hover-bg)] text-white font-serif text-[16px] transition-colors shadow-[var(--sn-shadow-btn)] whitespace-nowrap"
+                    className="inline-flex items-center justify-center w-[226px] h-[48px] rounded-[8px] bg-[var(--sn-btn-muted-bg)] hover:bg-[var(--sn-btn-muted-hover-bg)] text-white font-medium text-[15px] transition-colors shadow-[var(--sn-shadow-btn)] whitespace-nowrap"
                   >
                     {bodyGlowFeature.card1Cta}
                   </a>
@@ -388,7 +388,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                       href={bodyGlowFeature.card2Href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center w-[226px] h-[48px] rounded-[8px] bg-[var(--sn-btn-secondary-bg)] hover:bg-[var(--sn-btn-primary-hover-bg)] text-white font-serif text-[16px] transition-colors shadow-[var(--sn-shadow-btn)] whitespace-nowrap"
+                      className="inline-flex items-center justify-center w-[226px] h-[48px] rounded-[8px] bg-[var(--sn-btn-secondary-bg)] hover:bg-[var(--sn-btn-primary-hover-bg)] text-white font-medium text-[15px] transition-colors shadow-[var(--sn-shadow-btn)] whitespace-nowrap"
                     >
                       {bodyGlowFeature.card2Cta}
                     </a>
@@ -414,7 +414,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 </p>
               </Reveal>
               <Reveal animation="slide-left" delay={0.1}>
-                <h3 className="font-serif text-[24px] lg:text-[48px] leading-[1.3] text-[var(--sn-text-strong)] mt-2">
+                <h3 className="font-semibold text-[24px] lg:text-[42px] leading-[1.3] text-[var(--sn-text-strong)] mt-2">
                   {location.headline}
                 </h3>
               </Reveal>
@@ -444,7 +444,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                     href={location.ctaHref}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center w-[297px] h-[53px] rounded-[8px] border-2 border-[var(--sn-btn-primary-border)] bg-[var(--sn-btn-primary-bg)] hover:bg-[var(--sn-btn-primary-hover-bg)] text-[var(--sn-btn-primary-text)] font-serif text-[20px] transition-colors shadow-[var(--sn-shadow-btn)] whitespace-nowrap"
+                    className="inline-flex items-center justify-center w-[297px] h-[53px] rounded-[8px] border-2 border-[var(--sn-btn-primary-border)] bg-[var(--sn-btn-primary-bg)] hover:bg-[var(--sn-btn-primary-hover-bg)] text-[var(--sn-btn-primary-text)] font-medium text-[18px] transition-colors shadow-[var(--sn-shadow-btn)] whitespace-nowrap"
                   >
                     {location.ctaLabel}
                   </a>
@@ -486,7 +486,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                   href={location.ctaHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center w-[226px] h-[48px] rounded-[8px] border-2 border-[var(--sn-btn-primary-border)] bg-[var(--sn-btn-primary-bg)] hover:bg-[var(--sn-btn-primary-hover-bg)] text-[var(--sn-btn-primary-text)] font-serif text-[16px] transition-colors shadow-[var(--sn-shadow-btn)] whitespace-nowrap"
+                  className="inline-flex items-center justify-center w-[226px] h-[48px] rounded-[8px] border-2 border-[var(--sn-btn-primary-border)] bg-[var(--sn-btn-primary-bg)] hover:bg-[var(--sn-btn-primary-hover-bg)] text-[var(--sn-btn-primary-text)] font-medium text-[15px] transition-colors shadow-[var(--sn-shadow-btn)] whitespace-nowrap"
                 >
                   {location.ctaLabel}
                 </a>

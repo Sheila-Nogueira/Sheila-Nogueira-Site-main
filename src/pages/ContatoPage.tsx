@@ -21,7 +21,7 @@ export function ContatoPage() {
                 </p>
               </Reveal>
               <Reveal animation="rise" delay={0.1} immediate className="mt-3">
-                <h1 className="font-serif text-[40px] lg:text-[56px] leading-[1.25] text-[var(--sn-text-primary)]">
+                <h1 className="font-semibold text-[36px] lg:text-[52px] leading-[1.25] text-[var(--sn-text-primary)]">
                   {hero.headline}
                 </h1>
               </Reveal>
@@ -44,7 +44,7 @@ export function ContatoPage() {
                   href={hero.whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center w-[210px] lg:w-[297px] h-[48px] lg:h-[53px] rounded-[12px] bg-[var(--sn-btn-primary-bg)] hover:bg-[var(--sn-btn-primary-hover-bg)] text-[var(--sn-btn-primary-text)] text-[16px] lg:text-[18px] transition-colors shadow-[var(--sn-shadow-btn)] whitespace-nowrap"
+                  className="inline-flex items-center justify-center w-[210px] lg:w-[297px] h-[48px] lg:h-[53px] rounded-[12px] bg-[var(--sn-btn-primary-bg)] hover:bg-[var(--sn-btn-primary-hover-bg)] text-[var(--sn-btn-primary-text)] font-medium text-[15px] lg:text-[18px] transition-colors shadow-[var(--sn-shadow-btn)] whitespace-nowrap"
                 >
                   {hero.ctaLabel}
                 </a>
@@ -67,7 +67,7 @@ export function ContatoPage() {
                 </p>
               </Reveal>
               <Reveal animation="slide" delay={0.08}>
-                <h2 className="font-serif text-[32px] lg:text-[40px] leading-[1.3] text-[var(--sn-text-primary)] mt-2">
+                <h2 className="font-semibold text-[30px] lg:text-[38px] leading-[1.3] text-[var(--sn-text-primary)] mt-2">
                   {social.headline}
                 </h2>
               </Reveal>

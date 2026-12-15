@@ -24,7 +24,7 @@ export function Footer({ onNavigate }: FooterProps) {
           {/* Brand Column */}
           <div className="lg:col-span-5 text-center lg:text-left">
             <Reveal animation="fade">
-              <h3 className="font-serif text-[22px] lg:text-[26px] leading-[1.3] text-[var(--sn-text-primary)]">
+              <h3 className="font-semibold text-[22px] lg:text-[26px] leading-[1.3] text-[var(--sn-text-primary)]">
                 {SITE_INFO.brandName}
               </h3>
             </Reveal>
@@ -55,7 +55,7 @@ export function Footer({ onNavigate }: FooterProps) {
                       e.preventDefault();
                       onNavigate(item.route, item.hash);
                     }}
-                    className="text-[14px] text-[var(--sn-text-primary)] hover:text-[var(--sn-hover-link)] transition-colors inline-block sn-text-shimmer whitespace-nowrap"
+                    className="text-[14px] font-medium text-[var(--sn-text-primary)] hover:text-[var(--sn-hover-link)] transition-colors inline-block sn-text-shimmer whitespace-nowrap"
                   >
                     {item.label}
                   </a>
@@ -163,7 +163,7 @@ export function Footer({ onNavigate }: FooterProps) {
         {/* Bottom Copyright + Agency Logo + Tagline */}
         <div className="pt-4 grid grid-cols-1 lg:grid-cols-3 gap-4 items-center text-center">
           <Reveal animation="fade" className="lg:text-left">
-            <p className="text-[13px] leading-[1.5] text-[var(--sn-text-primary)]">
+            <p className="text-[13px] font-light leading-[1.5] text-[var(--sn-text-primary)]">
               © {SITE_INFO.copyrightYear} {SITE_INFO.brandName}{' '}
               <span className="text-[var(--sn-text-accent)]">-</span> Todos os direitos reservados.
             </p>

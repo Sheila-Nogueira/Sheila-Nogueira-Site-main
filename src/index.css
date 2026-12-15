@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 @theme {
-  --font-serif: "Hedvig Letters Serif", Georgia, serif;
-  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-serif: "Montserrat", system-ui, -apple-system, sans-serif;
+  --font-sans: "Montserrat", system-ui, -apple-system, sans-serif;
 
   --color-cream: #faf8f5;
   --color-stone-soft: #e8e6e3;
@@ -20,8 +20,8 @@
 }
 
 :root {
-  --font-primary: "Hedvig Letters Serif", serif;
-  --font-secondary: "Manrope", sans-serif;
+  --font-primary: "Montserrat", system-ui, -apple-system, sans-serif;
+  --font-secondary: "Montserrat", system-ui, -apple-system, sans-serif;
   --container-header: 1240px;
   --container-content: 1224px;
 
@@ -193,9 +193,18 @@ html[data-theme="campanha-janeiro"] .sn-hover--border-glow:hover {
 
 html {
   scroll-behavior: smooth;
-  font-family: var(--font-secondary);
+  font-family: var(--font-primary);
+  font-weight: 400;
   color: var(--sn-text-primary);
   background-color: var(--sn-bg-base);
+}
+
+body,
+button,
+input,
+textarea,
+select {
+  font-family: var(--font-primary);
 }
 
 h1,
@@ -205,7 +214,8 @@ h4,
 h5,
 h6 {
   font-family: var(--font-primary);
-  font-weight: 400;
+  font-weight: 600;
+  letter-spacing: -0.015em;
   text-wrap: balance;
 }
 
