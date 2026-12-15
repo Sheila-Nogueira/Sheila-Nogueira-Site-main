@@ -91,7 +91,7 @@ export const HOME_DATA = {
       'Fisioterapia especializada, estética e cuidado individualizado em cada fase da sua jornada.',
     primaryCta: {
       label: 'Agendar pelo WhatsApp',
-      href: 'https://wa.me/5527998533318',
+      href: 'https://api.whatsapp.com/send/?phone=5527998533318&text=Ol%C3%A1%2C+vim+do+Site+e+gostaria+de+saber+mais%21',
     },
     secondaryCta: {
       label: 'Conhecer Tratamentos',
