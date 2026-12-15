@@ -1,4 +1,5 @@
 import React from 'react';
+import { Phone } from 'lucide-react';
 import { CONTATO_DATA, SITE_INFO } from '../data/siteData';
 import { Reveal } from '../components/Reveal';
 import { FacebookIcon, InstagramIcon } from '../components/SocialIcons';
@@ -32,7 +33,7 @@ export function ContatoPage() {
               </Reveal>
             </div>
 
-            <div className="lg:col-span-5 flex justify-center lg:justify-center">
+            <div className="lg:col-span-5 flex flex-col items-center justify-center gap-4">
               <Reveal
                 animation="slide-right"
                 delay={0.1}
@@ -48,6 +49,23 @@ export function ContatoPage() {
                 >
                   {hero.ctaLabel}
                 </a>
+              </Reveal>
+
+              <Reveal animation="fade" delay={0.15} immediate>
+                <div className="flex flex-col items-center gap-1 text-center">
+                  <span className="text-[12px] font-light uppercase tracking-[0.08em] text-[var(--sn-text-secondary)]">
+                    Telefone e WhatsApp
+                  </span>
+                  <a
+                    href={hero.whatsappHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 text-[15px] lg:text-[16px] font-medium text-[var(--sn-text-primary)] hover:text-[var(--sn-hover-link)] transition-colors"
+                  >
+                    <Phone className="w-4 h-4 shrink-0" aria-hidden="true" />
+                    <span>{SITE_INFO.phoneDisplay}</span>
+                  </a>
+                </div>
               </Reveal>
             </div>
           </div>
@@ -73,16 +91,19 @@ export function ContatoPage() {
               </Reveal>
             </div>
 
-            <div className="lg:col-span-5 flex items-center justify-center gap-16">
+            <div className="lg:col-span-5 flex flex-wrap items-center justify-center gap-10 lg:gap-14">
               <Reveal animation="slide">
                 <a
                   href={SITE_INFO.instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Instagram Sheila Nogueira"
-                  className="inline-flex items-center justify-center text-[var(--sn-social-ig)] hover:text-[var(--sn-social-ig-hover)] transition-colors p-2 hover:scale-110 duration-200"
+                  className="group inline-flex flex-col items-center gap-2.5 text-[var(--sn-social-ig)] hover:text-[var(--sn-social-ig-hover)] transition-colors p-2"
                 >
-                  <InstagramIcon className="w-[45px] h-[45px]" />
+                  <InstagramIcon className="w-[45px] h-[45px] transition-transform duration-200 group-hover:scale-110" />
+                  <span className="text-[14px] font-medium text-[var(--sn-text-primary)] group-hover:text-[var(--sn-hover-link)] transition-colors">
+                    {SITE_INFO.instagramHandle}
+                  </span>
                 </a>
               </Reveal>
 
@@ -92,9 +113,12 @@ export function ContatoPage() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Facebook Sheila Nogueira"
-                  className="inline-flex items-center justify-center text-[var(--sn-social-fb)] hover:text-[var(--sn-social-fb-hover)] transition-colors p-2 hover:scale-110 duration-200"
+                  className="group inline-flex flex-col items-center gap-2.5 text-[var(--sn-social-fb)] hover:text-[var(--sn-social-fb-hover)] transition-colors p-2"
                 >
-                  <FacebookIcon className="w-[45px] h-[45px]" />
+                  <FacebookIcon className="w-[45px] h-[45px] transition-transform duration-200 group-hover:scale-110" />
+                  <span className="text-[14px] font-medium text-[var(--sn-text-primary)] group-hover:text-[var(--sn-hover-link)] transition-colors">
+                    {SITE_INFO.facebookHandle}
+                  </span>
                 </a>
               </Reveal>
             </div>
