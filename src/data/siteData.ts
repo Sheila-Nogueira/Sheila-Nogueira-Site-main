@@ -152,7 +152,7 @@ export const HOME_DATA = {
       animation: 'slide-left',
       hover: 'grow',
       hoverBorderGlow: true,
-      hoverBorderColor: 'rgb(23, 107, 224)',
+      hoverBorderColor: 'var(--sn-hover-border-card)',
     },
     {
       id: 'laser-time',

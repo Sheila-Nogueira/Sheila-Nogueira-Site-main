@@ -50,11 +50,11 @@ export function BodyGlowIcon({
         className={className}
         aria-hidden="true"
       >
-        <rect width="48" height="48" rx="12" fill="#ded7d0" />
+        <rect width="48" height="48" rx="12" fill="var(--sn-bg-icon)" />
         <g
           transform="translate(12 12)"
           fill="none"
-          stroke="#241f1c"
+          stroke="var(--sn-text-primary)"
           strokeWidth="2"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -74,11 +74,11 @@ export function BodyGlowIcon({
         className={className}
         aria-hidden="true"
       >
-        <rect width="48" height="48" rx="12" fill="#ded7d0" />
+        <rect width="48" height="48" rx="12" fill="var(--sn-bg-icon)" />
         <g
           transform="translate(12 12)"
           fill="none"
-          stroke="#241f1c"
+          stroke="var(--sn-text-primary)"
           strokeWidth="2"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -97,11 +97,11 @@ export function BodyGlowIcon({
       className={className}
       aria-hidden="true"
     >
-      <rect width="48" height="48" rx="12" fill="#ded7d0" />
+      <rect width="48" height="48" rx="12" fill="var(--sn-bg-icon)" />
       <g
         transform="translate(12 12)"
         fill="none"
-        stroke="#241f1c"
+        stroke="var(--sn-text-primary)"
         strokeWidth="2"
         strokeLinecap="round"
         strokeLinejoin="round"

@@ -12,11 +12,11 @@ export function Footer({ onNavigate }: FooterProps) {
     'https://wa.me/5527998533318?text=Ol%C3%A1%2C%20vim%20do%20Site%20e%20gostaria%20de%20saber%20mais!';
 
   return (
-    <footer className="w-full bg-[#e8e6e3] text-[#241f1c]">
+    <footer className="w-full bg-[var(--sn-bg-footer)] text-[var(--sn-text-primary)]">
       <div className="max-w-[1224px] mx-auto px-4 lg:px-[80px] py-[40px] lg:py-[24px]">
-        {/* Top gold hairline bar */}
+        {/* Top hairline bar */}
         <Reveal animation="fade">
-          <div className="w-full lg:w-[199px] h-[3px] bg-[#b2977a] mb-4" />
+          <div className="w-full lg:w-[199px] h-[3px] bg-[var(--sn-accent-bar)] mb-4" />
         </Reveal>
 
         {/* Top row: Brand + Nav Links + Agendamentos */}
@@ -24,12 +24,12 @@ export function Footer({ onNavigate }: FooterProps) {
           {/* Brand Column */}
           <div className="lg:col-span-5 text-center lg:text-left">
             <Reveal animation="fade">
-              <h3 className="font-serif text-[22px] lg:text-[26px] leading-[1.3] text-[#241f1c]">
+              <h3 className="font-serif text-[22px] lg:text-[26px] leading-[1.3] text-[var(--sn-text-primary)]">
                 {SITE_INFO.brandName}
               </h3>
             </Reveal>
             <Reveal animation="slide" delay={0.12}>
-              <p className="text-[14px] lg:text-[13px] leading-[1.4] text-[#241f1c]/85 mt-2">
+              <p className="text-[14px] lg:text-[13px] leading-[1.4] text-[var(--sn-text-secondary)] mt-2">
                 {SITE_INFO.footerSubtitle}
               </p>
             </Reveal>
@@ -55,7 +55,7 @@ export function Footer({ onNavigate }: FooterProps) {
                       e.preventDefault();
                       onNavigate(item.route, item.hash);
                     }}
-                    className="text-[14px] text-[#241f1c] hover:text-[#b2977a] transition-colors inline-block sn-text-shimmer whitespace-nowrap"
+                    className="text-[14px] text-[var(--sn-text-primary)] hover:text-[var(--sn-hover-link)] transition-colors inline-block sn-text-shimmer whitespace-nowrap"
                   >
                     {item.label}
                   </a>
@@ -65,16 +65,16 @@ export function Footer({ onNavigate }: FooterProps) {
 
             {/* Agendamentos info right-aligned on desktop, centered on mobile */}
             <Reveal animation="fade" className="text-center lg:text-right">
-              <p className="text-[14px] font-semibold text-[#241f1c] mb-1">
+              <p className="text-[14px] font-semibold text-[var(--sn-text-primary)] mb-1">
                 Agendamentos
               </p>
-              <div className="space-y-1 text-[14px] leading-[1.3] text-[#241f1c]">
+              <div className="space-y-1 text-[14px] leading-[1.3] text-[var(--sn-text-primary)]">
                 <p>
                   <a
                     href={whatsappFooterHref}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="hover:text-[#b2977a] transition-colors"
+                    className="hover:text-[var(--sn-hover-link)] transition-colors"
                   >
                     WhatsApp: {SITE_INFO.phoneDisplay}
                   </a>
@@ -84,7 +84,7 @@ export function Footer({ onNavigate }: FooterProps) {
                     href={whatsappFooterHref}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="hover:text-[#b2977a] transition-colors"
+                    className="hover:text-[var(--sn-hover-link)] transition-colors"
                   >
                     Atendimento com hora marcada!
                   </a>
@@ -94,7 +94,7 @@ export function Footer({ onNavigate }: FooterProps) {
                     href={whatsappFooterHref}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="hover:text-[#b2977a] transition-colors"
+                    className="hover:text-[var(--sn-hover-link)] transition-colors"
                   >
                     {SITE_INFO.city}
                   </a>
@@ -113,7 +113,7 @@ export function Footer({ onNavigate }: FooterProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram Sheila Nogueira"
-                className="inline-flex items-center justify-center text-[#db64c9] hover:text-[#b2977a] transition-colors p-1"
+                className="inline-flex items-center justify-center text-[var(--sn-social-ig)] hover:text-[var(--sn-social-ig-hover)] transition-colors p-1"
               >
                 <InstagramIcon className="w-7 h-7" />
               </a>
@@ -123,7 +123,7 @@ export function Footer({ onNavigate }: FooterProps) {
                 href={SITE_INFO.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[14px] leading-[1.3] text-[#241f1c] hover:text-[#b2977a] transition-colors"
+                className="text-[14px] leading-[1.3] text-[var(--sn-text-primary)] hover:text-[var(--sn-hover-link)] transition-colors"
               >
                 {SITE_INFO.instagramHandle}
               </a>
@@ -137,7 +137,7 @@ export function Footer({ onNavigate }: FooterProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Facebook Sheila Nogueira"
-                className="inline-flex items-center justify-center text-[#3b5998] hover:text-[#1a2bde] transition-colors p-1"
+                className="inline-flex items-center justify-center text-[var(--sn-social-fb)] hover:text-[var(--sn-social-fb-hover)] transition-colors p-1"
               >
                 <FacebookIcon className="w-7 h-7" />
               </a>
@@ -147,7 +147,7 @@ export function Footer({ onNavigate }: FooterProps) {
                 href={SITE_INFO.facebookUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[14px] leading-[1.3] text-[#241f1c] hover:text-[#b2977a] transition-colors"
+                className="text-[14px] leading-[1.3] text-[var(--sn-text-primary)] hover:text-[var(--sn-hover-link)] transition-colors"
               >
                 {SITE_INFO.facebookHandle}
               </a>
@@ -157,15 +157,15 @@ export function Footer({ onNavigate }: FooterProps) {
 
         {/* Divider line */}
         <Reveal animation="fade">
-          <div className="w-full h-[1px] bg-[#241f1c]" />
+          <div className="w-full h-[1px] bg-[var(--sn-border-divider)]" />
         </Reveal>
 
         {/* Bottom Copyright + Agency Logo + Tagline */}
         <div className="pt-4 grid grid-cols-1 lg:grid-cols-3 gap-4 items-center text-center">
           <Reveal animation="fade" className="lg:text-left">
-            <p className="text-[13px] leading-[1.5] text-[#241f1c]">
+            <p className="text-[13px] leading-[1.5] text-[var(--sn-text-primary)]">
               © {SITE_INFO.copyrightYear} {SITE_INFO.brandName}{' '}
-              <span className="text-[#b2977a]">-</span> Todos os direitos reservados.
+              <span className="text-[var(--sn-text-accent)]">-</span> Todos os direitos reservados.
             </p>
           </Reveal>
 
@@ -188,7 +188,7 @@ export function Footer({ onNavigate }: FooterProps) {
           </div>
 
           <Reveal animation="fade" className="lg:text-right">
-            <p className="text-[13px] leading-[1.5] text-[#b2977a] tracking-[0.16em]">
+            <p className="text-[13px] leading-[1.5] text-[var(--sn-text-accent)] tracking-[0.16em]">
               {SITE_INFO.tagline}
             </p>
           </Reveal>

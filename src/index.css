@@ -24,13 +24,178 @@
   --font-secondary: "Manrope", sans-serif;
   --container-header: 1240px;
   --container-content: 1224px;
+
+  /* ==========================================================================
+     IDENTIDADE INSTITUCIONAL ORIGINAL (PADRÃO)
+     Para restaurar após janeiro, remova data-theme="campanha-janeiro" no index.html
+     ========================================================================== */
+  --sn-bg-base: #faf8f5;
+  --sn-bg-surface: #ffffff;
+  --sn-bg-sticky: #faf8f5;
+  --sn-bg-header: rgba(250, 248, 245, 0.95);
+  --sn-bg-alt: #e8e6e3;
+  --sn-bg-section-warm: #d8c3a5;
+  --sn-bg-section-soft: #e6dbd1;
+  --sn-bg-section-highlight: #c8b9ab;
+  --sn-bg-section-accent: #b2977a;
+  --sn-bg-section-accent-soft: rgba(179, 152, 123, 0.62);
+  --sn-bg-footer: #e8e6e3;
+  --sn-bg-card: #faf8f5;
+  --sn-bg-card-alt: #e8e6e3;
+  --sn-bg-icon: #ded7d0;
+  --sn-bg-placeholder: #e8e6e3;
+  --sn-bg-ig-placeholder: rgba(216, 195, 165, 0.3);
+
+  --sn-text-primary: #241f1c;
+  --sn-text-strong: #000000;
+  --sn-text-secondary: rgba(36, 31, 28, 0.85);
+  --sn-text-muted: rgba(36, 31, 28, 0.8);
+  --sn-text-accent: #b2977a;
+  --sn-text-on-accent: #faf8f5;
+  --sn-text-on-accent-muted: rgba(250, 248, 245, 0.9);
+  --sn-text-hero-kicker: #d9ccbd;
+  --sn-text-hero-accent: #b2977a;
+
+  --sn-border-subtle: rgba(36, 31, 28, 0.08);
+  --sn-border-card: transparent;
+  --sn-border-divider: #241f1c;
+  --sn-accent-bar: #b2977a;
+  --sn-hover-link: #b2977a;
+
+  --sn-btn-primary-bg: #25d366;
+  --sn-btn-primary-hover-bg: #075e54;
+  --sn-btn-primary-text: #ffffff;
+  --sn-btn-primary-hover-text: #ffffff;
+  --sn-btn-primary-border: #25d366;
+  --sn-btn-laser-hover-bg: #faf8f5;
+  --sn-btn-laser-hover-text: #25d366;
+  --sn-btn-bodyglow-text: #075e54;
+  --sn-btn-bodyglow-hover-bg: #8e7861;
+  --sn-btn-secondary-bg: #b2977a;
+  --sn-btn-secondary-hover-bg: #241f1c;
+  --sn-btn-secondary-text: #ffffff;
+  --sn-btn-muted-bg: #9e9789;
+  --sn-btn-muted-hover-bg: #b2977a;
+
+  --sn-social-ig: #db64c9;
+  --sn-social-ig-hover: #b2977a;
+  --sn-social-fb: #3b5998;
+  --sn-social-fb-hover: #1a2bde;
+
+  --sn-hover-border-primary: rgb(37, 211, 102);
+  --sn-hover-border-card: rgb(23, 107, 224);
+  --sn-hover-border-dark: rgb(26, 26, 26);
+
+  --sn-shadow-card: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --sn-shadow-btn: 0 4px 16px rgba(0, 0, 0, 0.12);
+  --sn-shadow-media: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --sn-selection-bg: rgba(178, 151, 122, 0.3);
+}
+
+/* ============================================================================
+   CAMPANHA SAZONAL DE JANEIRO — "ANO NOVO, PELE NOVA."
+   Paleta: #F8F8F8 | #F0F0F0 | #E6E6E6 | #FFFFFF | #D8D8D8 | #383838 | #777777
+   ============================================================================ */
+html[data-theme="campanha-janeiro"] {
+  --sn-bg-base: #F8F8F8;
+  --sn-bg-surface: #FFFFFF;
+  --sn-bg-sticky: #F0F0F0;
+  --sn-bg-header: rgba(255, 255, 255, 0.96);
+  --sn-bg-alt: #F0F0F0;
+  --sn-bg-section-warm: #F0F0F0;
+  --sn-bg-section-soft: #E6E6E6;
+  --sn-bg-section-highlight: #E6E6E6;
+  --sn-bg-section-accent: #383838;
+  --sn-bg-section-accent-soft: #F0F0F0;
+  --sn-bg-footer: #E6E6E6;
+  --sn-bg-card: #FFFFFF;
+  --sn-bg-card-alt: #FFFFFF;
+  --sn-bg-icon: #E6E6E6;
+  --sn-bg-placeholder: #F0F0F0;
+  --sn-bg-ig-placeholder: #F0F0F0;
+
+  --sn-text-primary: #383838;
+  --sn-text-strong: #383838;
+  --sn-text-secondary: #777777;
+  --sn-text-muted: #777777;
+  --sn-text-accent: #777777;
+  --sn-text-on-accent: #FFFFFF;
+  --sn-text-on-accent-muted: #E6E6E6;
+  --sn-text-hero-kicker: #E6E6E6;
+  --sn-text-hero-accent: #FFFFFF;
+
+  --sn-border-subtle: #D8D8D8;
+  --sn-border-card: #D8D8D8;
+  --sn-border-divider: #D8D8D8;
+  --sn-accent-bar: #383838;
+  --sn-hover-link: #777777;
+
+  --sn-btn-primary-bg: #383838;
+  --sn-btn-primary-hover-bg: #262626;
+  --sn-btn-primary-text: #FFFFFF;
+  --sn-btn-primary-hover-text: #FFFFFF;
+  --sn-btn-primary-border: #383838;
+  --sn-btn-laser-hover-bg: #FFFFFF;
+  --sn-btn-laser-hover-text: #383838;
+  --sn-btn-bodyglow-text: #FFFFFF;
+  --sn-btn-bodyglow-hover-bg: #262626;
+  --sn-btn-secondary-bg: #383838;
+  --sn-btn-secondary-hover-bg: #777777;
+  --sn-btn-secondary-text: #FFFFFF;
+  --sn-btn-muted-bg: #383838;
+  --sn-btn-muted-hover-bg: #777777;
+
+  --sn-social-ig: #383838;
+  --sn-social-ig-hover: #777777;
+  --sn-social-fb: #383838;
+  --sn-social-fb-hover: #777777;
+
+  --sn-hover-border-primary: #383838;
+  --sn-hover-border-card: #D8D8D8;
+  --sn-hover-border-dark: #D8D8D8;
+
+  --sn-shadow-card: 0 4px 20px rgba(56, 56, 56, 0.05);
+  --sn-shadow-btn: 0 4px 14px rgba(56, 56, 56, 0.12);
+  --sn-shadow-media: 0 6px 24px rgba(56, 56, 56, 0.06);
+  --sn-selection-bg: rgba(56, 56, 56, 0.14);
+}
+
+/* Cards de tratamentos elevados apenas na campanha sazonal de janeiro */
+html[data-theme="campanha-janeiro"] .sn-treatment-card {
+  background-color: #FFFFFF;
+  border: 1px solid #D8D8D8;
+  border-radius: 16px;
+  padding: 14px;
+  box-shadow: 0 4px 20px rgba(56, 56, 56, 0.04);
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+html[data-theme="campanha-janeiro"] .sn-treatment-card:hover {
+  border-color: #C8C8C8;
+  box-shadow: 0 10px 28px rgba(56, 56, 56, 0.08);
+}
+
+/* Suaviza efeitos de hover excessivos na campanha clean de janeiro */
+html[data-theme="campanha-janeiro"] .sn-hover--lift:hover {
+  translate: 0 -4px;
+  box-shadow: 0 12px 28px -12px rgba(56, 56, 56, 0.18);
+}
+
+html[data-theme="campanha-janeiro"] .sn-hover--glow:hover {
+  filter: none;
+  box-shadow: 0 8px 24px -6px rgba(56, 56, 56, 0.12);
+}
+
+html[data-theme="campanha-janeiro"] .sn-hover--border-glow:hover {
+  box-shadow: 0 0 0 1.5px var(--sn-hover-border-primary);
+  animation: none;
 }
 
 html {
   scroll-behavior: smooth;
   font-family: var(--font-secondary);
-  color: #241f1c;
-  background-color: #faf8f5;
+  color: var(--sn-text-primary);
+  background-color: var(--sn-bg-base);
 }
 
 h1,

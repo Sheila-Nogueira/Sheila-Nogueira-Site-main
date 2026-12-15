@@ -23,7 +23,7 @@ export function MobileSlideshow({ onNavigate }: MobileSlideshowProps) {
   return (
     <section
       aria-label="Destaques em cartaz"
-      className="lg:hidden relative w-full h-[412px] overflow-hidden bg-[#241f1c]"
+      className="lg:hidden relative w-full h-[412px] overflow-hidden bg-[var(--sn-bg-section-accent)]"
     >
       {slides.map((slide, idx) => (
         <a

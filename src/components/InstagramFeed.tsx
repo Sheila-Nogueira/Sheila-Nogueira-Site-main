@@ -42,7 +42,7 @@ export function InstagramFeed() {
       animation="slide"
       hover="glow"
       loop="float"
-      hoverBorderColor="rgb(26, 26, 26)"
+      hoverBorderColor="var(--sn-hover-border-dark)"
       hoverBorderWidth={2}
       className="max-w-[973px] mx-auto w-full rounded-md"
     >
@@ -58,7 +58,7 @@ export function InstagramFeed() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={`Ver postagem de ${SITE_INFO.instagramHandle} no Instagram`}
-              className="group relative block aspect-square overflow-hidden bg-[#d8c3a5]/30 rounded-[4px]"
+              className="group relative block aspect-square overflow-hidden bg-[var(--sn-bg-ig-placeholder)] rounded-[4px]"
             >
               <img
                 src={post.image}

@@ -122,7 +122,7 @@ export default function App() {
   );
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#faf8f5] text-[#241f1c]">
+    <div className="min-h-screen flex flex-col bg-[var(--sn-bg-base)] text-[var(--sn-text-primary)]">
       <StickyBar />
       <Header currentRoute={route} onNavigate={handleNavigate} />
 
